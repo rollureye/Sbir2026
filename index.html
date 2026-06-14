@@ -1,1 +1,37 @@
 
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026年中台灣9縣市SBIR聯合成果展</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #1E3A7B; }
+.wrap {
+  position: fixed;
+  top: -45px;
+  left: 0;
+  right: 0;
+  bottom: -45px;
+}
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <iframe id="frame" src="" allowfullscreen></iframe>
+</div>
+<script>
+var GAS = 'https://script.google.com/macros/s/AKfycby9xiTsVCXM7PT4oyvQyTtVNATdZ3NW6Nqo2Z8Tm-9zjR9AAJ13tAUM-uAFYSc2_M8N/exec';
+var params = new URLSearchParams(window.location.search);
+var page   = params.get('page') || 'county';
+document.getElementById('frame').src = GAS + '?page=' + encodeURIComponent(page);
+</script>
+</body>
+</html>
